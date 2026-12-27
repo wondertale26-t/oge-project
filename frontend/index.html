@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ОГЭ · Математика и информатика</title>
+<link rel="stylesheet" href="static/style.css?v=1612-bank2">
+<link rel="stylesheet" href="static/theme.css?v=1812">
+<link rel="stylesheet" href="static/student-polish.css?v=1812">
+<link rel="stylesheet" href="static/planner-layout.css?v=defense-layout3">
+<link rel="stylesheet" href="static/progress-charts.css?v=defense1">
+<link rel="stylesheet" href="/static/exam-ui.css"></head>
+<body>
+
+<header class="header-bar">
+  <div class="header-left">
+    <h1 class="project-title">ОГЭ · Математика и информатика</h1>
+    <div class="task-counter" hidden>📊 Задач в банке: <strong id="total-tasks-count">…</strong></div>
+    <div class="task-counter" id="student-badge" style="display:none"></div>
+    <button class="btn" id="logout-btn" style="display:none" onclick="logout()">Выйти</button>
+    <a id="teacher-link" class="btn gray" href="/teacher.html" title="Панель учителя (вход по паролю)" style="text-decoration:none">👩‍🏫 Учитель</a>
+    <button id="theme-open" class="btn header-theme" type="button">⚙ Оформление</button>
+
+  </div>
+</header>
+
+<div id="login-screen" class="login-wrap" style="display:none">
+  <div class="card login-card">
+    <div class="login-emblem">∑</div><h2>Твой путь к ОГЭ</h2>
+    <p>Войди в свой аккаунт или создай профиль по псевдониму.</p>
+    <div class="auth-switch"><button type="button" class="active" id="auth-login" aria-pressed="true" onclick="authMode(false)">Вход</button><button type="button" id="auth-register" aria-pressed="false" onclick="authMode(true)">Регистрация</button></div>
+    <form id="login-form" onsubmit="event.preventDefault();loginStudent()" style="display:grid;gap:12px;margin-top:15px">
+      <div id="register-fields" hidden><fieldset class="grade-picker"><legend>Твой класс</legend>
+        <div class="grade-controls"><label>Параллель<select id="reg-grade" aria-label="Номер класса"><option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option><option value="6" >6</option><option value="7" >7</option><option value="8" >8</option><option value="9" selected>9</option><option value="10" >10</option><option value="11" >11</option></select></label>
+        <label>Буква<select id="reg-letter"><option value="">Без буквы</option><option selected>А</option><option >Б</option><option >В</option><option >Г</option><option >Д</option><option >Е</option><option >Ж</option><option >З</option><option >И</option><option >К</option><option >Л</option><option >М</option><option >Н</option><option >О</option><option >П</option><option >Р</option><option >С</option><option >Т</option><option >У</option><option >Ф</option><option >Х</option><option >Ц</option><option >Ч</option><option >Ш</option><option >Щ</option><option >Э</option><option >Ю</option><option >Я</option><option >Ё</option><option >Й</option><option >Ъ</option><option >Ы</option><option >Ь</option></select></label>
+        <output id="grade-result" aria-live="polite">9А</output></div><input id="reg-class" type="hidden" value="9А"></fieldset></div>
+      <label><span id="student-login-label">Логин</span><input id="student-login" autocomplete="username" placeholder="Логин" maxlength="30" required></label>
+      <label>Пароль<input id="student-password" type="password" autocomplete="current-password" placeholder="Пароль" required></label>
+      <p id="practice-login-hint" class="login-hint" hidden>Оставь предложенный логин или придумай свой. От 3 до 30 букв и цифр, можно использовать точку, дефис и _. Пароль — от 8 символов.</p><button id="auth-submit" class="btn">Войти</button><p id="login-error" role="alert"></p>
+    </form>
+  </div>
+</div>
+
+<div id="app" style="display:none">
+  <nav class="nav-tabs" aria-label="Разделы ученика">
+    <button class="nav-tab active" aria-current="page" onclick="showTab('tasks',this)">📚 Задачи</button>
+    <button class="nav-tab" id="variants-tab" onclick="showTab('variants',this)">📝 Варианты и экзамены</button>
+    <button class="nav-tab" onclick="showTab('progress',this)">📊 Мой прогресс</button>
+    <button type="button" class="model-badge off model-settings-button" id="model-badge" hidden title="Настройки ИИ" aria-label="Статус и настройки ИИ" onclick="showAISettings()">Подключить ИИ</button>
+  </nav>
+
+  <div class="main-wrapper">
+    <div class="tab-content active" id="tab-tasks">
+      <div class="tasks-layout">
+        <button id="toggle-catalog" aria-expanded="true" aria-controls="sidebar" type="button" onclick="toggleCatalog()">Скрыть темы</button>
+        <aside class="sidebar" id="sidebar">
+          <div class="course-pick">
+<label for="subject">Предмет</label>
+<select id="subject"><option value="math">Математика</option><option value="inf">Информатика</option></select>
+
+<details id="homework"><summary>Задания учителя</summary><div id="my-work" aria-live="polite"></div><button id="work-refresh" class="btn gray" type="button">Обновить</button></details>
+</div><div class="sidebar-header">
+            <h2>📚 Содержание курса</h2>
+            <button id="collapse-topics" class="catalog-collapse" type="button" onclick="collapseAllSections()">Свернуть разделы</button>
+          </div>
+          <div class="tree-container" id="tree-container"></div>
+        </aside>
+        <div class="splitter" id="splitter"></div>
+        <main class="content">
+          <div class="content-header">
+            <h1 id="current-title" tabindex="-1" class="content-title">Выберите тему</h1>
+            <div class="content-stats" id="zone-stats"></div>
+          </div>
+          <div id="practice-nav" hidden></div>
+          <div class="tasks-list" id="tasks-list">
+            <div class="empty-state"><div class="empty-icon">👈</div><p>Откройте раздел и выберите тему</p></div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-variants"><div class="variant-wrap" id="variant-wrap"></div></div>
+    <div class="tab-content" id="tab-progress">
+      <div class="progress-wrap" id="progress-wrap">
+        <div class="empty-state"><p>Статистика появится после входа.</p></div>
+      </div>
+
+    </div>
+  </div>
+  <button id="global-tutor" class="tutor-fab" hidden onclick="openContextTutor()" title="ИИ-помощник" aria-label="ИИ-помощник"><span class="tutor-fab-orbit"></span><span class="tutor-fab-icon">✦</span><span class="tutor-fab-caption">ИИ</span></button>
+</div>
+<div id="selection-warning" role="status" hidden></div>
+<button id="ask-selection" class="btn" hidden>✦ Спросить у ИИ</button>
+<div id="tutor-modal" class="tutor-modal" role="dialog" aria-modal="true" aria-labelledby="tutor-title" aria-hidden="true">
+  <div class="tutor-window">
+    <div class="tutor-head">
+      <div class="tutor-brand"><span class="tutor-brand-icon">✦</span><span><b id="tutor-title">ИИ-помощник</b><small>Математика и информатика · ОГЭ</small></span></div>
+      <button class="tutor-close" onclick="tutorClose()" aria-label="Закрыть">×</button>
+    </div>
+    <div id="active-quote" class="active-quote" hidden></div>
+    <div class="tutor-quick" id="tutor-quick"></div>
+    <div id="tutor-messages" class="tutor-messages" role="log" aria-live="polite"></div>
+    <form class="tutor-compose" onsubmit="event.preventDefault();sendTutorMessage();">
+      <input id="tutor-input" aria-label="Вопрос ИИ" type="text" maxlength="4000" placeholder="Напиши свой вопрос…">
+      <button id="tutor-send" class="btn">Отправить</button>
+    </form>
+    <div class="tutor-privacy"><span>🔒</span> Не указывай личные данные — просто задай вопрос по учёбе.</div>
+  </div>
+</div>
+<footer class="footer-bar">
+  <div class="footer-content">
+    <p class="footer-text">ОГЭ · Математика и информатика</p>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="static/vendor/katex/katex.min.css">
+<script src="static/vendor/katex/katex.min.js"></script>
+<script src="static/vendor/katex/contrib/auto-render.min.js"></script>
+<script src="static/task-math.js?v=1612-bank2"></script>
+<script src="static/assistant-text.js?v=defense1"></script>
+<script src="static/ai-connect.js?v=1812"></script>
+<script src="static/progress-charts.js?v=defense1"></script>
+<script src="static/app.js?v=1812"></script>
+<script src="static/exam-ui.js"></script>
+<script src="static/platform-v2.js?v=1812"></script>
+<script src="static/planner.js?v=defense-layout3"></script>
+<script src="static/theme.js?v=defense1"></script>
+
+<script src="static/course.js"></script></body>
+</html>

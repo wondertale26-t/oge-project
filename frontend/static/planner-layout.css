@@ -1,0 +1,69 @@
+/* The weekly planner uses the same content edges as progress, not the variant max-width. */
+#progress-wrap > .embedded-planner {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 22px);
+  margin: clamp(16px, 2vw, 28px) 0 30px;
+}
+.embedded-planner > :is(.planner-overview, .planner-calendar, .planner-chat) { grid-column: 1 / -1; }
+.embedded-planner > :is(.planner-avail, .planner-prefs) { container-type: inline-size; }
+.embedded-planner .v2-card { min-width: 0; width: 100%; }
+.embedded-planner .planner-inputs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.embedded-planner :is(.planner-inputs, .busy-row) input, .embedded-planner .busy-row select {
+  font-size: .93rem; min-width: 0; padding: 9px; width: 100%; min-height: 42px;
+}
+.embedded-planner .busy-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) repeat(2, minmax(0, 1fr)) 2.5rem;
+  grid-template-areas: "day start end delete" "title title title delete";
+  align-items: end;
+  padding: clamp(9px, 1vw, 14px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.embedded-planner .busy-field { display: grid; min-width: 0; gap: 5px; font-size: .83rem; color: var(--muted); }
+.embedded-planner .busy-day { grid-area: day; }
+.embedded-planner .busy-start { grid-area: start; }
+.embedded-planner .busy-end { grid-area: end; }
+.embedded-planner .busy-title { grid-area: title; }
+.embedded-planner .busy-drop { grid-area: delete; min-width: 0; width: 100%; padding-inline: 0; min-height: 42px; }
+.embedded-planner #busy-add { margin-top: 8px; }
+.embedded-planner .planner-days { gap: 7px; }
+.embedded-planner .planner-days label { cursor: pointer; min-height: 40px; }
+.embedded-planner .planner-days input { width: auto; margin: 0; accent-color: var(--brand-text); }
+.embedded-planner .planner-days label:has(input:checked) { border-color: var(--brand-text); }
+.theme-dark .embedded-planner .planner-days input { accent-color: #c3b9ff; }
+.theme-dark .embedded-planner .planner-days label:has(input:checked) { border-color: #9d8feb !important; }
+.embedded-planner .planner-calendar .week-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); overflow: visible; }
+.embedded-planner .planner-calendar .week-day { min-width: 0; min-height: 138px; }
+.embedded-planner .planner-calendar .week-day h4 { overflow-wrap: anywhere; }
+.embedded-planner .planner-chat { scroll-margin-block: 14px; }
+.embedded-planner .planner-chat-compose input { width: 100%; min-height: 42px; }
+@media (max-width: 600px) {
+  .embedded-planner .planner-chat-compose input { flex-basis: auto; }
+}
+.embedded-planner .planner-prefs p:empty { display: none; }
+@container (max-width: 405px) {
+  .embedded-planner .busy-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) 2.5rem;
+    grid-template-areas: "day day delete" "start end delete" "title title title";
+  }
+  .embedded-planner .busy-drop { align-self: start; }
+}
+@media (max-width: 1040px) {
+  .embedded-planner .planner-calendar .week-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  #progress-wrap > .embedded-planner { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 670px) {
+  .embedded-planner .planner-calendar .week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .embedded-planner .planner-overview .hero-math { display: none; }
+}
+@media (max-width: 355px) {
+  .embedded-planner .planner-calendar .week-grid { grid-template-columns: minmax(0, 1fr); }
+  .embedded-planner .planner-calendar .week-day { min-height: 86px; }
+}

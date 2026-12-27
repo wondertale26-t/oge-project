@@ -1,0 +1,469 @@
+{
+  "repairs": {
+    "314140": {
+      "text_sha256": "3eb8209bd03de2bf550643cac84964046f5309cd30db467c0bc3fa0d781ef40a",
+      "text": "В фирме «Родник» стоимость колодца в рублях рассчитывается по формуле C = 6000 + 4100·n, где n — число колец. Рассчитайте стоимость колодца из 6 колец.",
+      "answer": "30600",
+      "solution": "Подставляем n = 6: C = 6000 + 4100·6 = 6000 + 24 600 = 30 600 рублей.",
+      "formula": null,
+      "kind": "answer"
+    },
+    "479987": {
+      "text_sha256": "e59a9c5e123b29ffedb3c1e23284aaf4987552b9170c12b4d5ec4c59b15de8ff",
+      "text": "Решите уравнение 3(x + 7) − 2(x − 7) = 7.",
+      "answer": "-28",
+      "solution": "Раскроем скобки: 3x + 21 − 2x + 14 = 7. Значит x + 35 = 7 и x = −28.",
+      "formula": "3(x+7)-2(x-7)=7",
+      "kind": "equation"
+    },
+    "480023": {
+      "text_sha256": "9474f0fa547933c7bc249c73dc2bf59b04f0494031868cba753af5b0f04bb289",
+      "text": "Решите уравнение 3(x + 9) − 2(x − 9) = 9.",
+      "answer": "-36",
+      "solution": "После раскрытия скобок получаем x + 45 = 9, то есть x = −36.",
+      "formula": "3(x+9)-2(x-9)=9",
+      "kind": "equation"
+    },
+    "480049": {
+      "text_sha256": "a7430f3966dc1db8081e4abe17bba4ae877282a4dbb567bc71e7c5b8a8f451d2",
+      "text": "Решите уравнение 2(x − 9) = x + 9.",
+      "answer": "27",
+      "solution": "Раскрываем скобки: 2x − 18 = x + 9. Вычитаем x и прибавляем 18 к обеим частям: x = 27.",
+      "formula": "2(x-9)=x+9",
+      "kind": "equation"
+    },
+    "480067": {
+      "text_sha256": "602b364ea878f7b56c0fd88dc2300dbd72d769fb2ac9b976b5e893100eb308cd",
+      "text": "Решите уравнение 5x − 5 = 17 + 3x.",
+      "answer": "11",
+      "solution": "Собираем слагаемые с x слева, числа справа: 2x = 22, значит x = 11.",
+      "formula": "5x-5=17+3x",
+      "kind": "equation"
+    },
+    "480072": {
+      "text_sha256": "59ee24ff54c843b068cb66b393c69813739a2cdf0394786fa6606133a75fba02",
+      "text": "Решите уравнение 2(x − 9) − x = 9.",
+      "answer": "27",
+      "solution": "После раскрытия скобок получаем x − 18 = 9, значит x = 27.",
+      "formula": "2(x-9)-x=9",
+      "kind": "equation"
+    },
+    "480135": {
+      "text_sha256": "a89e706bc25872dde876b979cc45072f72dd9d36fbf20dc8ded76cc4f6c7de49",
+      "text": "Сколько миллиметров составляет высота боковины шины, имеющей маркировку 235/50 R17?",
+      "answer": "117,5",
+      "solution": "Число 235 обозначает ширину в миллиметрах, 50 — высоту боковины в процентах ширины. Высота равна 235·0,50 = 117,5 мм.",
+      "formula": null,
+      "kind": "no_illustration_needed"
+    },
+    "480139": {
+      "text_sha256": "c06d0c7f81a9ab9aa51a8dbfcc1b4b95b0941a15947ce59da4173907caba966c",
+      "text": "Сколько миллиметров составляет высота боковины шины, имеющей маркировку 235/55 R18?",
+      "answer": "129,25",
+      "solution": "Число 235 обозначает ширину в миллиметрах, 55 — высоту боковины в процентах ширины. Высота равна 235·0,55 = 129,25 мм.",
+      "formula": null,
+      "kind": "no_illustration_needed"
+    },
+    "314141": {
+      "text_sha256": "a2a267f7970f7f54f6691c0e1d80d5217fe31b06d7f801a9b4eeb7341f8f1eac",
+      "text": "В фирме «Родник» стоимость колодца в рублях рассчитывается по формуле C = 6000 + 4100·n, где n — число колец. Рассчитайте стоимость колодца из 4 колец.",
+      "answer": "22400",
+      "solution": "Подставляем n = 4: C = 6000 + 4100·4 = 6000 + 16400 = 22400 рублей.",
+      "formula": null,
+      "kind": "answer"
+    },
+    "314142": {
+      "text_sha256": "bb50f905a9fef183a6a3d57e94d597c583cc014ff25969281bb2f988c123fd22",
+      "text": "В фирме «Родник» стоимость колодца в рублях рассчитывается по формуле C = 6000 + 4100·n, где n — число колец. Рассчитайте стоимость колодца из 7 колец.",
+      "answer": "34700",
+      "solution": "Подставляем n = 7: C = 6000 + 4100·7 = 6000 + 28700 = 34700 рублей.",
+      "formula": null,
+      "kind": "answer"
+    },
+    "314227": {
+      "text_sha256": "363e701bf294b310fe3d2c805f0087ec3e710708db7a0accb923f74c9585d427",
+      "text": "В фирме «Родник» стоимость колодца в рублях рассчитывается по формуле C = 6000 + 4100·n, где n — число колец. Рассчитайте стоимость колодца из 9 колец.",
+      "answer": "42900",
+      "solution": "Подставляем n = 9: C = 6000 + 4100·9 = 6000 + 36900 = 42900 рублей.",
+      "formula": null,
+      "kind": "answer"
+    },
+    "480255": {
+      "text_sha256": "26d97dc74cf7016b536660cf63b4f3bf4a9b96bb1bbc9191dcb8e5215697dadd",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 24, AB = 45. Найдите AC.",
+      "answer": "48",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 48.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/bfa5c0ac1ad073cbcc5fa7cde88700f41c7ecef897fcc0306d8f314ddde1fb84.svg",
+        "data/figures/168f8eda5251019be794780a99f6955cba6c00bdf90248a44ee33b44ed855f0d.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    },
+    "480367": {
+      "text_sha256": "77ff7ddb08f2c290f18cc64476db2ce0c9f1fcb4579c87e76071c69e6c72690f",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 15, AB = 14. Найдите AC.",
+      "answer": "30",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 30.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/9cef8f950106309d6a02b74995f01910849f0641739d241b097cbf86e8409cf4.svg",
+        "data/figures/bb61b24034e841507189d43b25cff96d07ea06d7514ecdac1a17e29d93729c6d.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    },
+    "480375": {
+      "text_sha256": "26d97dc74cf7016b536660cf63b4f3bf4a9b96bb1bbc9191dcb8e5215697dadd",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 37, AB = 56. Найдите AC.",
+      "answer": "74",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 74.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/9a71a55a4953b96edae17deeac233727f34691986f65d3856c5ab035d01fcfbf.svg",
+        "data/figures/1cd9ddd0500cd64ee06d6d6b9c7bf7126fb80f7b85399d7f788c95acba735e20.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    },
+    "480397": {
+      "text_sha256": "77ff7ddb08f2c290f18cc64476db2ce0c9f1fcb4579c87e76071c69e6c72690f",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 23, AB = 26. Найдите AC.",
+      "answer": "46",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 46.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/7d211dd7bee3851bbf3b7a33eae2721c104d5fad06094a7dd029ca3c0642efec.svg",
+        "data/figures/8fc07678c3f4ef9b3c4bfbf5aef686e8163bde6d57817e31e8808756d9ee8ba6.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    },
+    "480409": {
+      "text_sha256": "26d97dc74cf7016b536660cf63b4f3bf4a9b96bb1bbc9191dcb8e5215697dadd",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 12, AB = 18. Найдите AC.",
+      "answer": "24",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 24.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/ba360cb7f475df36620f78a77cfae28858e569e9e218719c733acb318fb1d7a1.svg",
+        "data/figures/dc1c09f65d4c7af8fac9601e40bc61c4a52dded58128c19da0b12670bc55e2f1.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    },
+    "480412": {
+      "text_sha256": "77ff7ddb08f2c290f18cc64476db2ce0c9f1fcb4579c87e76071c69e6c72690f",
+      "text": "Диагонали AC и BD прямоугольника ABCD пересекаются в точке O. Известно, что BO = 17, AB = 16. Найдите AC.",
+      "answer": "34",
+      "solution": "Диагонали прямоугольника равны и делятся точкой пересечения пополам. Поэтому AC = BD = 2·BO = 34.",
+      "formula": null,
+      "kind": "diagram",
+      "image_paths": [
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg",
+        "data/figures/497a0dbca6593d3545dfcfc0c9ed338ad19bf58835d3452a491e6870cd0d5a71.svg",
+        "data/figures/6aa32ccbf3a65c56df59521c6cd6085f6116a3cbdfddec0a1148f7ab5efad409.svg",
+        "data/figures/c9f75c10425edd1a6a750480d3a3a030240615d3d8a6158cd12e940772a67402.svg",
+        "data/figures/bd3c83ae8ca73a2f60f8eae87c411ff98cf98abbfa06c5c694f840ba4e0befbb.svg",
+        "data/figures/f075c1381863ddf888d1043545dc40ad4ac0d4b4c277ebe806a1a217fc04a9b9.svg"
+      ],
+      "diagram": "data/defense_assets/reviewed-rectangle-diagonals.svg"
+    }
+  },
+  "review": {
+    "479717": {
+      "text_sha256": "e957666b85b3504e0accbef241d6e9104bddc6e8aa26850a73fd9c291f1a7231",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479729": {
+      "text_sha256": "25e0c0ca64fb1cf5635e37265d7c6c71c1a6fc1a706194f86d34de35eb0062ec",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479735": {
+      "text_sha256": "7f0e52dcf45ae7a851c6e013e44b6de3164417df6ae2cc14b6cbe42147b6a2b7",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479744": {
+      "text_sha256": "c23b2cd65e91e0e48d576228b8fb5bff6f71e6bdc49065bfcea30471995b5a67",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479764": {
+      "text_sha256": "3f50c3effeb2a847b985feea9285d8585ac76865e6fbd09c5b101d6e76d0e939",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479783": {
+      "text_sha256": "dd7864ce99e1280aa94b8b69687b9806a33647bc301d42d0f23d8ebdde62df71",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479860": {
+      "text_sha256": "d4c29753ae94c9434b9c65487c4afd1f31a567d10cda35fb59fb74d9ad055406",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479914": {
+      "text_sha256": "d6cb55d6c270c734770af27179734a65107dd53de2eba09605afa83677409cf7",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479934": {
+      "text_sha256": "3f005b8d0f58e9905b8949e8652c393aabf292ff05dcd0c99e5682c64cc45484",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479942": {
+      "text_sha256": "76a77f0bd3faf85645ab9e471654719e2573248b4e441f9b4134e29006b06328",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "479952": {
+      "text_sha256": "7dd4528c2c878e987a86fdaddfa5ea36ba1a65909caa8dade1f4f3e2ec90d00a",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480130": {
+      "text_sha256": "5d7ca2ebfcc40b0cdb1d2a4d3bc66fab6c07d32f1750a86befa82b13ff6aba9f",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480132": {
+      "text_sha256": "7d9a1438832bd6b0672217cd5070d5193c7d29b811a38ed7e7a81e4da9c3e4c2",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480140": {
+      "text_sha256": "5b16923200e47ace21a0e9e4739437d08873e425b0d3abe02d671ec40771f252",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480143": {
+      "text_sha256": "82fbf9d02aeb8ec02f0b35564948ac7a5e5d5ec99a7ee15d19ae149bd16feb75",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480145": {
+      "text_sha256": "616ee979bbc344794e6e38a36c2f2238aca49439f200dcb428e5cde2386dbc8e",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480197": {
+      "text_sha256": "057d7ba3fb2bdf1b8d05d5d976fad46f1e05ca99024fa7ccc7533a8e052a465f",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480231": {
+      "text_sha256": "9d22e6f6242e3ed989bf18267ede4c690911db00af7b4d2ec2d61eacdb35c026",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480271": {
+      "text_sha256": "0768c54867f55b4820c1838b893e62498e0fd59ee467e509cc4ad50d54db7ed4",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480277": {
+      "text_sha256": "e495edbee84300cb0e824809de9e4d3352cc4e8fb33c9dcb6cc587ed3ba61e72",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480294": {
+      "text_sha256": "fec801fc30cbfb12df0b0f33d0a1e790d971fe0098e1db4099b5e22bdd24f843",
+      "reason": "Вместо исходной формулы сохранилось только описание изображения; запись не подтверждена.",
+      "kind": "unverified_formula",
+      "image_paths": []
+    },
+    "480441": {
+      "text_sha256": "94505b9c8378b7c2d6c5b3a22db68ccd42db140544c34337740d94c64eed8871",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480594": {
+      "text_sha256": "1041b553ff357a356da279fb574f716aea42ecfb7851dcd3907b014ae0c36675",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "480595": {
+      "text_sha256": "29881946fdeb7405a6fe1689f1e64f29114aa71c531e0608af918de1fdcbb0f3",
+      "reason": "Отсутствует исходный план или рисунок; размеры и обозначения не подтверждены.",
+      "kind": "missing_media",
+      "image_paths": []
+    },
+    "479922": {
+      "text_sha256": "a589066bb12a251801986389b77b077ad834c331789758b89f0a30b8bfd9b04d",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/7afb573ef9d1ebeb04dac133f5a21a7c40fb8e6f36b2ae112cb5ed36825b1232.svg",
+        "data/figures/fec4f891f949fcde38db2fcba02c216e3dfaa53ca1cfccd080e21592ab38f2e4.svg",
+        "data/figures/4a2163a1f72e225ab716f34dc8370e57b0d708fb35e6796e4cabd8243ddf0f74.svg",
+        "data/figures/c09f5782d14f68753a7f354524eabe5b80a72fa48c0917c69ecd7453aa67afec.svg"
+      ]
+    },
+    "480153": {
+      "text_sha256": "944d8a9eefeee04d91e5c8b79babf473c5873f06fe7d2c0cd10d88408f61f737",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/3ff3bdff759a7f804d878b2764b606e853c7c44cbc6c79f51727da7999b55db5.svg",
+        "data/figures/f36e679ce0d95ccefe6948aa4b5776da7fe7e0795880283a5aba7a7fc6e58606.svg",
+        "data/figures/cd35573e698d14fd57178fe0e4d56fac70c14088a7fd58a2a97e4739e68fca94.svg",
+        "data/figures/4a2163a1f72e225ab716f34dc8370e57b0d708fb35e6796e4cabd8243ddf0f74.svg"
+      ]
+    },
+    "480160": {
+      "text_sha256": "6fa3dfa6b05431112e59941bccede20c76408efb153a7c03f71f5b99ddad7c3c",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/49b54e27a3c76ec5b0fa57062ee7558e1870d4320c1478a8955457be7aa94f7e.svg",
+        "data/figures/f42ad09b409aaefba174e26096b20ffb35754fa079dbbd06bc42c4a5c6befe69.svg",
+        "data/figures/37f8183b61aff713985d335f7ffd35ea75025ba5d0a899729d75a6c39299a990.svg",
+        "data/figures/8e7a62787354052cf3de9d2234e2a86dfdcee1d46b161ff9e3886e87ebfca5d7.svg",
+        "data/figures/49b54e27a3c76ec5b0fa57062ee7558e1870d4320c1478a8955457be7aa94f7e.svg",
+        "data/figures/f42ad09b409aaefba174e26096b20ffb35754fa079dbbd06bc42c4a5c6befe69.svg",
+        "data/figures/37f8183b61aff713985d335f7ffd35ea75025ba5d0a899729d75a6c39299a990.svg",
+        "data/figures/8e7a62787354052cf3de9d2234e2a86dfdcee1d46b161ff9e3886e87ebfca5d7.svg"
+      ]
+    },
+    "480185": {
+      "text_sha256": "0184e57df4a36477204f2f80093ec1871784966437dd0b3653c6701953bee44e",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/c9c9729829c590e5c54afe5b03edafb03901d42cae5a6ba138081618af739914.svg",
+        "data/figures/cd35573e698d14fd57178fe0e4d56fac70c14088a7fd58a2a97e4739e68fca94.svg",
+        "data/figures/fec4f891f949fcde38db2fcba02c216e3dfaa53ca1cfccd080e21592ab38f2e4.svg",
+        "data/figures/4a2163a1f72e225ab716f34dc8370e57b0d708fb35e6796e4cabd8243ddf0f74.svg"
+      ]
+    },
+    "480191": {
+      "text_sha256": "1acb3c74797e457fe6bb1435ccdc923dc7843d0da526628c40e123b031467522",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/a28a1e11be5dc78315aa4cbb0ba92d77ef0b8bd9ff1406454dc95835aa568d31.svg",
+        "data/figures/1ff6c72106bd1777ea95add2d17ff58827eff7a4ff672928c6f07cdf7fec2a61.svg",
+        "data/figures/a831662fb24fa94e0c8ab2bab437d189abf8b2306b1903ee8708e6a1c1e94b69.svg",
+        "data/figures/c36b8f49eda04b468f656b28b5851d0b4fd55a39c813f0cf986d26ae584387a6.svg"
+      ]
+    },
+    "480308": {
+      "text_sha256": "ee095382e4a8f26c3f399837ccc8434a61fd6c712dc0bb93f79562e0a8099424",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/de0460ba3af006549609e9c9aefbd782b454e13d79d614faab89fbb5b8807577.svg",
+        "data/figures/fac7c79d5b3eb54122e60d79e9dc9a1ba8a9067655175d117ad4776cebfd3968.svg",
+        "data/figures/58d65035fa6d81a907792e7dcafe73be2a34b513519c9f5f8efa695ebf46c0f6.svg",
+        "data/figures/3f03e6c092a0897ee444679b3d6a363a1d317dbc2f6ccf01617087835ddbc814.svg"
+      ]
+    },
+    "480322": {
+      "text_sha256": "f97bbe33db47ce409eba64f3d25e06b88e8381842ce544f3a704a7f787ff41f5",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/ac184001566feaa4882e16f0a861db0b7b09abfc59377b2a1064b42d2a9f3904.svg",
+        "data/figures/7683475e17be4e4eb6ffaa9c90431b8871d57a17c9f153160f72dabed8e86f70.svg",
+        "data/figures/2141469d028b9745aed6179437c1d7e504d17c5a907b172c3a40dbe6b70850e1.svg",
+        "data/figures/c36b8f49eda04b468f656b28b5851d0b4fd55a39c813f0cf986d26ae584387a6.svg"
+      ]
+    },
+    "480353": {
+      "text_sha256": "52aedf977e766b8aa8b18db9de9e06a6639fcc516e8c41381182e20a0da64f31",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/0dfad3f1c6ebfc7806d171f6f091acba00c76e29b078c8affb44f21b8e65dd90.svg",
+        "data/figures/d0706b0075941439a9ad23f31fbe4bb3c0c2d6db53d7042ac9be440516a3b635.svg",
+        "data/figures/748837ee447caad6bf98a4abe167acf10b3107a827913186f268a17f017b6e6e.svg",
+        "data/figures/dc08351b47347f0eeb58b62269d2401a00880457ba568a43c3d1ff26e4f2d320.svg",
+        "data/figures/0dfad3f1c6ebfc7806d171f6f091acba00c76e29b078c8affb44f21b8e65dd90.svg",
+        "data/figures/d0706b0075941439a9ad23f31fbe4bb3c0c2d6db53d7042ac9be440516a3b635.svg",
+        "data/figures/748837ee447caad6bf98a4abe167acf10b3107a827913186f268a17f017b6e6e.svg",
+        "data/figures/dc08351b47347f0eeb58b62269d2401a00880457ba568a43c3d1ff26e4f2d320.svg"
+      ]
+    },
+    "480373": {
+      "text_sha256": "2952bf6bfaa78474eec9a9aad7e306595f01b72bfc121784a62c5ddfa6664dc5",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/a7b051b4feb1c6e92e0a7597737a70ae39e06819af06b2d019c4c1ad4bed9a46.svg",
+        "data/figures/5f9f81958e8d8cbfe4aeebda0c320aa7a66a1e41b1c8810ed3df8ae760f765eb.svg",
+        "data/figures/de31818bf6547cbd3a3f0c9987226a35a73657e8508630c3987134cbfcab738f.svg",
+        "data/figures/3547f2792578d97f136e71f2c00fbf0028a13977857b9e609c48353c8e6af483.svg"
+      ]
+    },
+    "480411": {
+      "text_sha256": "4e1a441ceb9b97966ba5ac5e3e23ba60066cef70b62a667a1118656f89b36851",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/3290a0370db2325f9ca477505d5eea9dd4e129ecf0ddca84ce72f3a0f2a737c8.svg",
+        "data/figures/348a309028e0e46a2c693fcc3b7bba54d67c1616b4ba0fedc03e18723f94f30a.svg",
+        "data/figures/a8b6769f488c5777d2a1a4f4d86149bed244d857a5dc03d5767539d068f75cad.svg",
+        "data/figures/d3b1f1b2cb73507f97480167108552bb2b459df5d15d526eb09e584bfd46eaa7.svg"
+      ]
+    },
+    "480413": {
+      "text_sha256": "052f52003923ba7ed2f9bff6a2319fc13a9ff72543a9e6ae058d4a98aeee001e",
+      "reason": "Исходная координатная прямая не сохранилась. Оставшиеся изображения содержат только отдельные формулы, а не положения точек.",
+      "kind": "missing_number_line",
+      "image_paths": [
+        "data/figures/a103606bd22019911b78b471fbf30ac688bc4494e72ceb5dacc03406368f0c75.svg",
+        "data/figures/de31818bf6547cbd3a3f0c9987226a35a73657e8508630c3987134cbfcab738f.svg",
+        "data/figures/41d52aa2f0c5764bba56b2db3a6a6cfd99614c914680d1657f5aea596149ccaa.svg",
+        "data/figures/d60e4e26260a438650e2cb1c6b33f2013c1522e5f5a474a73b19597420ae6b2c.svg"
+      ]
+    }
+  }
+}

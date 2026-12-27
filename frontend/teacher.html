@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет учителя · OGE FIPI</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/theme.css?v=1812">
+  <link rel="stylesheet" href="/static/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/static/teacher-workspace.css?v=1812">
+  <script defer src="/static/vendor/katex/katex.min.js"></script>
+  <script defer src="/static/vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="/static/task-math.js?v=1612-bank2"></script>
+  <script defer src="/static/assistant-text.js"></script>
+  <script defer src="/static/ai-connect.js?v=1812"></script>
+  <script defer src="/static/theme.js"></script>
+  <script defer src="/static/teacher.js?v=1812"></script>
+  <script defer src="/static/teacher-bank.js?v=defense-quality1"></script>
+  <script defer src="/static/teacher-review.js?v=1812"></script>
+</head>
+<body class="teacher-page teacher-workspace">
+  <header class="teacher-top">
+    <div class="teacher-brand" aria-label="OGE FIPI, кабинет учителя">
+      <span class="teacher-brand-mark" aria-hidden="true">∑</span>
+      <span><b>OGE FIPI</b><small>Кабинет учителя</small></span>
+    </div>
+    <div class="teacher-top-actions">
+      <button id="theme-open" class="t-button t-subtle" type="button">Оформление</button>
+      <a id="student-link" class="t-button t-subtle" href="/">К кабинету ученика</a>
+      <button id="logout-btn" class="t-button t-subtle" type="button" hidden>Выйти</button>
+    </div>
+  </header>
+
+  <div id="teacher-boot" class="teacher-boot" role="status">Открываем кабинет…</div>
+  <section id="login-screen" class="teacher-login" hidden aria-labelledby="teacher-login-title">
+    <form id="teacher-login-form" class="t-card teacher-login-card">
+      <span class="t-kicker">УЧИТЕЛЬСКИЙ ДОСТУП</span>
+      <h1 id="teacher-login-title">Вход для учителя</h1>
+      <p>Введите логин и пароль от кабинета учителя.</p>
+      <label class="t-field">Логин<input id="lg" name="login" value="admin" required autocomplete="username"></label>
+      <label class="t-field">Пароль<input id="pw" name="password" type="password" required autocomplete="current-password"></label>
+      <button type="submit" class="t-button t-primary">Войти</button>
+      <p id="err" class="t-feedback" role="alert" hidden></p>
+      <small>Не используйте личные данные.</small>
+    </form>
+  </section>
+
+  <div id="app" class="teacher-shell" style="display:none">
+    <nav class="teacher-rail" aria-label="Разделы учительского кабинета">
+      <div class="teacher-role"><span class="t-kicker">РАБОЧЕЕ ПРОСТРАНСТВО</span><strong id="teacher-name">Учитель</strong></div>
+      <div class="teacher-nav">
+        <a href="#overview" data-panel="overview"><span data-icon="overview" aria-hidden="true"></span>Обзор</a>
+        <a href="#analytics" data-panel="analytics"><span data-icon="chart" aria-hidden="true"></span>Аналитика</a>
+        <a href="#profiles" data-panel="profiles"><span data-icon="people" aria-hidden="true"></span>Ученики</a>
+        <a href="#bank" data-panel="bank"><span data-icon="bank" aria-hidden="true"></span>Банк заданий</a>
+        <a href="#review" data-panel="review"><span data-icon="review" aria-hidden="true"></span>Проверка</a>
+        <a href="#settings" data-panel="settings"><span data-icon="settings" aria-hidden="true"></span>Настройки</a>
+      </div>
+      <div class="teacher-rail-foot">
+        <button id="model-badge" class="model-badge" type="button" hidden>Подключить ИИ</button>
+      </div>
+    </nav>
+    <main id="teacher-main" tabindex="-1">
+      <div class="teacher-main-inner">
+        <section id="view-overview" class="t-view" aria-labelledby="overview-title" hidden>
+          <div class="t-hero">
+            <div class="t-hero-copy">
+              <span class="t-kicker">КАБИНЕТ УЧИТЕЛЯ</span>
+              <h1 id="overview-title">Подготовка класса к ОГЭ</h1>
+              <p>Выберите группу для обзора успеваемости.</p>
+              <a class="t-button t-hero-action" href="#analytics">Открыть аналитику <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="t-hero-visual" aria-hidden="true"><span>∑</span><i></i><i></i></div>
+          </div>
+          <label class="t-field">Группа<select id="overview-cohort"><option value="seed">Тренировочные классы</option><option value="practice">Зарегистрированные ученики</option></select></label><div id="overview-content" aria-live="polite"></div>
+        </section>
+
+        <section id="view-analytics" class="t-view" aria-labelledby="analytics-title" hidden>
+          <div class="t-page-head">
+            <div><span class="t-kicker">УЧЕБНЫЕ РЕЗУЛЬТАТЫ</span><h1 id="analytics-title">Аналитика</h1>
+              <p>Сравните классы и периоды.</p></div>
+            <button type="button" class="t-button t-subtle" id="print-report"><span data-icon="print" aria-hidden="true"></span>Распечатать</button>
+          </div>
+          <form id="analytics-filters" class="t-card t-filter-grid">
+            <label class="t-field">Выборка<select id="analytics-cohort"><option value="seed">Тренировочные классы</option><option value="practice">Зарегистрированные ученики</option></select></label>
+            <label class="t-field">Класс<select id="scope"><option value="">Все классы</option></select></label>
+            <label class="t-field">Период<select id="analytics-period"><option value="7">Последние 7 дней</option><option value="14">Последние 14 дней</option><option value="30">Последние 30 дней</option></select></label>
+          </form>
+          <div id="analytics-content" aria-live="polite"></div>
+          <section class="t-card t-stack t-ai-report" id="teacher-ai-card" aria-labelledby="teacher-ai-title">
+            <div><span class="t-kicker">ПОМОЩНИК</span><h2 id="teacher-ai-title">Разбор выбранного среза</h2>
+              <p>ИИ получает агрегированные результаты без имён, логинов и ответов учеников. Не вводите личные данные.</p></div>
+            <div class="t-chips" id="teacher-ai-quick">
+              <button type="button" class="t-button t-subtle">Какие темы повторить первыми?</button>
+              <button type="button" class="t-button t-subtle">Как изменилась успеваемость?</button>
+              <button type="button" class="t-button t-subtle">Как помочь классу на этой неделе?</button>
+            </div>
+            <form id="teacher-ai-form" class="t-stack">
+              <label class="t-field">Вопрос<textarea id="teacher-ai-question" rows="2" maxlength="1200" placeholder="Например, что повторить перед следующим вариантом?"></textarea></label>
+              <button class="t-button t-primary" type="submit" id="teacher-ai-send">Получить разбор</button>
+            </form>
+            <p class="t-muted" id="teacher-ai-availability" role="status" hidden></p>
+            <div id="teacher-ai-output" class="t-ai-output" role="status" hidden></div>
+          </section>
+        </section>
+
+        <section id="view-profiles" class="t-view" aria-labelledby="profiles-title" hidden>
+          <div class="t-page-head"><div><span class="t-kicker">УЧЁТНЫЕ ЗАПИСИ</span><h1 id="profiles-title">Ученики</h1>
+            <p>Найдите профиль, посмотрите историю занятий или измените данные и доступ.</p></div></div>
+          <section class="t-card t-stack">
+            <h2>Назначить подборку</h2>
+            <form id="assign" class="t-stack">
+              <label class="t-field">Ученик с доступом<select id="assign-to" required></select></label>
+              <label class="t-field">Предмет<select id="assign-subject"><option value="">Математика</option><option value="И">Информатика</option></select></label>
+              <div id="assign-topics" role="group" aria-label="Номера заданий"></div>
+              <div><button type="submit" class="t-button t-primary">Назначить</button> <button type="button" id="assign-refresh" class="t-button t-subtle">Обновить результаты</button></div>
+              <output id="assign-message"></output><div id="work-list"></div>
+            </form>
+          </section>
+          <section class="t-card t-filter-grid">
+            <label class="t-field">Поиск<input id="profile-search" type="search" placeholder="Имя, класс или логин" maxlength="120"></label>
+            <label class="t-field">Класс<select id="profile-filter"><option value="">Все классы</option></select></label>
+            <label class="t-field">Сортировка<select id="profile-sort"><option value="name">По имени</option><option value="class">По классу</option><option value="new">Сначала новые</option><option value="access">С доступом вначале</option></select></label>
+          </section>
+          <section class="t-card t-stack" id="profile-list-card"><div class="t-card-head"><h2>Список профилей</h2><span class="t-count" id="profile-count"></span></div>
+            <div id="profile-list" aria-live="polite"></div>
+            <div id="profile-pages" class="t-pagination" aria-label="Страницы профилей" hidden></div>
+          </section>
+        </section>
+
+        <section id="view-bank" class="t-view" aria-labelledby="bank-title" hidden>
+          <div class="t-page-head"><div><span class="t-kicker">УЧЕБНЫЕ МАТЕРИАЛЫ</span><h1 id="bank-title">Банк заданий</h1><p>Проверьте состав банка и добавьте оригиналы из разрешённых материалов.</p></div></div>
+          <div id="bank-metrics" aria-live="polite"></div>
+          <section class="t-card t-stack" aria-labelledby="bank-import-title">
+            <div class="t-card-head"><div><span class="t-kicker">ПОПОЛНЕНИЕ БАНКА</span><h2 id="bank-import-title">Импорт материалов</h2></div></div>
+            <ol class="t-steps" aria-label="Этапы импорта"><li data-step="1" aria-current="step"><b>1</b>Выбор</li><li data-step="2"><b>2</b>Проверка</li><li data-step="3"><b>3</b>Предпросмотр</li><li data-step="4"><b>4</b>Добавление</li></ol>
+            <form id="source-preview-form" class="t-stack">
+              <div class="t-filter-grid t-bank-controls">
+                <label class="t-field">Номер задания<select id="source-number"><option value="">Все из архива</option><option value="1">Связанный блок №1–5</option><option value="6">№6</option><option value="7">№7</option><option value="8">№8</option><option value="9">№9</option><option value="10">№10</option><option value="11">№11</option><option value="12">№12</option><option value="13">№13</option><option value="14">№14</option><option value="15">№15</option><option value="16">№16</option><option value="17">№17</option><option value="18">№18</option><option value="19">№19</option><option value="20">№20</option><option value="21">№21</option><option value="22">№22</option><option value="23">№23</option><option value="24">№24</option><option value="25">№25</option></select></label>
+                <label class="t-field">Лимит, если нужен<input id="source-limit" type="number" min="1" max="100" placeholder="Все в архиве"></label>
+              </div>
+              <label class="t-field">Ссылка на источник (если её нет в архиве)
+                <div class="t-url-line"><input id="source-url" type="url" maxlength="2048" placeholder="https://…"><button class="t-button t-subtle" id="source-open" type="button" disabled>Открыть</button></div>
+              </label>
+              <p class="t-muted">Принимаются все позиции №1–25. Связанный блок №1–5 загружается целиком. Ссылка служит только для указания источника.</p>
+              <label class="t-field t-upload">ZIP с сохранённым HTML и картинками или разрешённой выгрузкой <input id="source-zip" type="file" accept=".zip,application/zip" required></label>
+              <div class="t-actions"><button type="submit" class="t-button t-primary" id="source-compare">Предпросмотр</button><button type="button" class="t-button t-subtle" id="source-reset">Сбросить</button></div>
+            </form>
+            <p id="bank-import-result" class="t-feedback" role="status" hidden></p>
+            <div id="source-preview" class="t-preview-grid" aria-live="polite"></div>
+            <div class="t-actions" id="source-commit-actions" hidden>
+              <button type="button" class="t-button t-primary" id="source-import">Добавить в банк</button>
+              <a class="t-button t-subtle" id="source-download">Скачать проверенный ZIP</a>
+            </div>
+          </section>
+          <section class="t-card t-stack" aria-labelledby="topics-heading">
+            <div class="t-card-head"><div><span class="t-kicker">РАЗМЕТКА ОРИГИНАЛОВ</span><h2 id="topics-heading">Подтемы импорта</h2></div><span id="topic-count" class="t-count"></span></div>
+            <p class="t-muted">Номер задания и код материала не определяют подтему. Если код не указан, карточка попадёт в «Импорт · подтема не назначена». Источник и попытки не меняются при переносе.</p>
+            <div class="t-filter-grid t-bank-controls">
+              <label class="t-field">Позиция<select id="topic-number"><option value="">Все позиции</option></select></label>
+              <label class="t-field">Разметка<select id="topic-scope"><option value="unmapped">Без подтемы</option><option value="all">Все импортированные</option></select></label>
+            </div>
+            <p id="topic-result" class="t-feedback" role="status" hidden></p>
+            <div id="topic-rows" aria-live="polite"></div><div id="topic-pages" class="t-pagination" aria-label="Страницы разметки"></div>
+          </section>
+          <div class="t-split">
+            <section class="t-card t-stack"><div class="t-card-head"><h2>Связанные блоки</h2></div><div id="bank-blocks"></div></section>
+            <section class="t-card t-stack"><div class="t-card-head"><h2>Журнал импорта</h2><button class="t-button t-subtle t-small" type="button" id="bank-refresh">Обновить</button></div><div id="bank-history"></div></section>
+          </div>
+          <section class="t-card"><details class="t-disclosure"><summary>Проверка условий и рисунков <span id="quality-count"></span></summary><div id="bank-quality" class="t-stack"></div></details></section>
+          <section class="t-card"><details class="t-disclosure"><summary>Задания по разделам</summary><div id="bank-sections"></div></details></section>
+        </section>
+
+        <section id="view-review" class="t-view" aria-labelledby="review-title" hidden>
+          <div class="t-page-head"><div><span class="t-kicker">ПРОВЕРКА РЕШЕНИЙ</span><h1 id="review-title">Проверка работ</h1><p>Оцените ответы, которые требуют внимания, или подготовьте вариант для занятия.</p></div>
+            <button class="t-button t-subtle" type="button" id="review-refresh">Обновить</button></div>
+          <div class="t-split">
+            <section class="t-card t-stack"><div class="t-card-head"><h2>Учебные ответы</h2><span class="t-count" id="review-count"></span></div><div id="teacher-pending"></div></section>
+            <section class="t-card t-stack"><div class="t-card-head"><h2>Завершённые экзамены</h2></div><div id="teacher-exams"></div></section>
+          </div>
+          <div class="t-split">
+            <section class="t-card t-stack">
+              <div><h2>Вариант для занятия</h2><p>Один номер задаёт одинаковый комплект во всех кабинетах.</p></div>
+              <form id="teacher-variant-form" class="t-stack">
+                <label class="t-field">Номер варианта<input id="teacher-seed" maxlength="64" placeholder="Пусто — случайный номер"></label>
+                <button class="t-button t-primary" type="submit">Создать вариант</button>
+              </form>
+              <div id="teacher-variant-result" class="t-feedback" role="status" hidden></div>
+            </section>
+            <section class="t-card t-stack">
+              <div><h2>Эталон ответа</h2><p>Сохраняется для конкретного задания. Исходный материал не меняется.</p></div>
+              <form id="teacher-answer-form" class="t-stack">
+                <label class="t-field">ID задания<input id="correct-qid" maxlength="64" required placeholder="Например, fipi-F89C42"></label>
+                <label class="t-field">Проверенный ответ<input id="correct-answer" maxlength="500" required></label>
+                <button class="t-button t-subtle" type="submit">Сохранить эталон</button>
+              </form>
+              <p id="teacher-answer-result" class="t-feedback" role="status" hidden></p>
+            </section>
+          </div>
+        </section>
+
+        <section id="view-settings" class="t-view" aria-labelledby="settings-title" hidden>
+          <div class="t-page-head"><div><span class="t-kicker">ПАРАМЕТРЫ КАБИНЕТА</span><h1 id="settings-title">Настройки</h1><p>Измените профиль, период аналитики и предпочтения помощника.</p></div></div>
+          <form id="teacher-settings-form" class="t-card t-stack">
+            <div><h2>Профиль и аналитика</h2><p>Это имя отображается в учительском кабинете. Используйте псевдоним.</p></div>
+            <div class="t-split">
+              <label class="t-field">Имя в кабинете<input id="pref-name" maxlength="64" required></label>
+              <label class="t-field">Период по умолчанию<select id="pref-period"><option value="7">7 дней</option><option value="14">14 дней</option><option value="30">30 дней</option></select></label>
+            </div>
+            <div class="t-inner-divider"></div>
+            <div><h2>Предпочтения ИИ</h2><p>Предпочтение будет доступно при следующем запуске. Для смены активной модели откройте подключение ИИ.</p></div>
+            <div class="t-split">
+              <label class="t-field">Предпочитаемый провайдер<select id="pref-provider"><option>Gemini</option><option>Ollama</option></select></label>
+              <label class="t-field">Имя модели (необязательно)<input id="pref-model" maxlength="100" placeholder="Выбор из доступных моделей"></label>
+            </div>
+            <div class="t-actions"><button type="submit" class="t-button t-primary">Сохранить настройки</button><button id="settings-ai" class="t-button t-subtle" type="button">Открыть подключение ИИ</button></div>
+            <p id="pref-result" class="t-feedback" role="status" hidden></p>
+          </form>
+          <div class="t-split">
+            <section class="t-card t-stack"><div><h2>Пароль учителя</h2><p>При смене пароля текущие учительские сессии завершатся.</p></div><button id="change-teacher-password" class="t-button t-subtle" type="button">Сменить пароль</button></section>
+            <section class="t-card t-stack"><div><h2>Оформление</h2><p>Цвет, контраст и анимация сохраняются в этом браузере.</p></div><button id="settings-theme" class="t-button t-subtle" type="button">Настроить оформление</button></section>
+          </div>
+        </section>
+        <footer class="t-foot">OGE FIPI · Математика и информатика</footer>
+      </div>
+    </main>
+  </div>
+  <dialog id="teacher-dialog" class="t-modal" aria-labelledby="teacher-dialog-title">
+    <div class="t-modal-head"><h2 id="teacher-dialog-title"></h2><button type="button" id="teacher-modal-close" class="t-button t-subtle t-icon-button" aria-label="Закрыть">×</button></div>
+    <div id="teacher-dialog-body"></div>
+  </dialog>
+</body>
+</html>

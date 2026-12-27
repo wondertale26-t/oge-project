@@ -1,0 +1,530 @@
+{
+  "pdf_sha256": "f3cebf96e7cb4e7936a50b5d49075438c72ad200c146a6d465860ef74a691ec7",
+  "source": "https://doc.fipi.ru/oge/demoversii-specifikacii-kodifikatory/2027/ma_9_2027.zip",
+  "answer_key": {
+    "page": 8
+  },
+  "blocks": {
+    "fipi-demo-2027-applied": [
+      {
+        "page": 4,
+        "box": [
+          446,
+          156,
+          817,
+          549
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "qid": "fipi-demo-2027-01",
+      "number": 1,
+      "zone": "1.3",
+      "source_category": "Связь, шины, печки",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            55,
+            398,
+            231
+          ]
+        }
+      ],
+      "block_id": "fipi-demo-2027-applied"
+    },
+    {
+      "qid": "fipi-demo-2027-02",
+      "number": 2,
+      "zone": "2.6",
+      "source_category": "Связь, шины, печки",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            232,
+            398,
+            303
+          ],
+          "mode": "text"
+        }
+      ],
+      "block_id": "fipi-demo-2027-applied"
+    },
+    {
+      "qid": "fipi-demo-2027-03",
+      "number": 3,
+      "zone": "3.9",
+      "source_category": "Связь, шины, печки",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            304,
+            398,
+            376
+          ],
+          "mode": "text"
+        }
+      ],
+      "block_id": "fipi-demo-2027-applied"
+    },
+    {
+      "qid": "fipi-demo-2027-04",
+      "number": 4,
+      "zone": "4.12",
+      "source_category": "Связь, шины, печки",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            27,
+            377,
+            398,
+            468
+          ],
+          "mode": "text"
+        }
+      ],
+      "block_id": "fipi-demo-2027-applied"
+    },
+    {
+      "qid": "fipi-demo-2027-05",
+      "number": 5,
+      "zone": "5.15",
+      "source_category": "Связь, шины, печки",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            446,
+            56,
+            817,
+            139
+          ],
+          "mode": "text"
+        }
+      ],
+      "block_id": "fipi-demo-2027-applied"
+    },
+    {
+      "qid": "fipi-demo-2027-06",
+      "number": 6,
+      "zone": "6.17",
+      "source_category": "Действия с десятичными дробями",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            446,
+            140,
+            817,
+            203
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-07",
+      "number": 7,
+      "zone": "7.21",
+      "source_category": "Числа на прямой",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            446,
+            204,
+            817,
+            315
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-08",
+      "number": 8,
+      "zone": "8.22",
+      "source_category": "Степени и корни",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            446,
+            333,
+            817,
+            413
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-09",
+      "number": 9,
+      "zone": "9.23",
+      "source_category": "Линейные уравнения",
+      "condition": [
+        {
+          "page": 5,
+          "box": [
+            446,
+            414,
+            817,
+            501
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-10",
+      "number": 10,
+      "zone": "10.26",
+      "source_category": "Классические вероятности",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            56,
+            398,
+            149
+          ],
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-11",
+      "number": 11,
+      "zone": "11.28",
+      "source_category": "Растяжения и сдвиги",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            150,
+            398,
+            392
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-12",
+      "number": 12,
+      "zone": "12.29",
+      "source_category": "Вычисление по формуле",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            27,
+            403,
+            398,
+            530
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-13",
+      "number": 13,
+      "zone": "13.33",
+      "source_category": "Системы неравенств",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            446,
+            56,
+            817,
+            213
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-14",
+      "number": 14,
+      "zone": "14.35",
+      "source_category": "Геометрическая прогрессия",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            446,
+            214,
+            817,
+            289
+          ],
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-15",
+      "number": 15,
+      "zone": "15.37",
+      "source_category": "Треугольники общего вида",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            446,
+            290,
+            817,
+            378
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-16",
+      "number": 16,
+      "zone": "16.42",
+      "source_category": "Окружность, вписанная в многоугольник",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            446,
+            379,
+            817,
+            472
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-17",
+      "number": 17,
+      "zone": "17.47",
+      "source_category": "Трапеция",
+      "condition": [
+        {
+          "page": 6,
+          "box": [
+            446,
+            473,
+            817,
+            540
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-18",
+      "number": 18,
+      "zone": "18.48",
+      "source_category": "Расстояние между точками и от точки до прямой",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            59,
+            398,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-19",
+      "number": 19,
+      "zone": "19.53",
+      "source_category": "Анализ геометрических высказываний",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            27,
+            241,
+            398,
+            350
+          ],
+          "mode": "text"
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-20",
+      "number": 20,
+      "zone": "20.55",
+      "source_category": "Неравенства",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            128,
+            817,
+            174
+          ]
+        }
+      ],
+      "solution": [
+        {
+          "page": 8,
+          "box": [
+            446,
+            125,
+            817,
+            546
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-21",
+      "number": 21,
+      "zone": "21.58",
+      "source_category": "Движение по прямой",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            175,
+            817,
+            244
+          ],
+          "mode": "text"
+        }
+      ],
+      "solution": [
+        {
+          "page": 9,
+          "box": [
+            27,
+            130,
+            398,
+            546
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-22",
+      "number": 22,
+      "zone": "22.63",
+      "source_category": "Кусочно-непрерывные функции",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            245,
+            817,
+            333
+          ]
+        }
+      ],
+      "solution": [
+        {
+          "page": 9,
+          "box": [
+            446,
+            145,
+            817,
+            546
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-23",
+      "number": 23,
+      "zone": "23.66",
+      "source_category": "Четырёхугольники",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            334,
+            817,
+            381
+          ]
+        }
+      ],
+      "solution": [
+        {
+          "page": 10,
+          "box": [
+            27,
+            90,
+            398,
+            546
+          ]
+        }
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-24",
+      "number": 24,
+      "zone": "24.70",
+      "source_category": "Окружности и их элементы",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            382,
+            817,
+            440
+          ]
+        }
+      ],
+      "solution": [
+        {
+          "page": 10,
+          "box": [
+            446,
+            102,
+            817,
+            546
+          ]
+        }
+      ],
+      "zones": [
+        "24.70",
+        "24.68"
+      ]
+    },
+    {
+      "qid": "fipi-demo-2027-25",
+      "number": 25,
+      "zone": "25.72",
+      "source_category": "Четырёхугольники",
+      "condition": [
+        {
+          "page": 7,
+          "box": [
+            446,
+            441,
+            817,
+            485
+          ]
+        }
+      ],
+      "solution": [
+        {
+          "page": 11,
+          "box": [
+            27,
+            124,
+            398,
+            505
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+/* Student-specific polish. Keep movement short, purposeful and optional. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #app .variant-builder, #app .preview-topics > span {
+    transition: box-shadow .2s ease, border-color .2s ease;
+  }
+  #app .variant-builder:focus-within {
+    box-shadow: 0 0 0 2px var(--accent, #7361d5);
+  }
+  #app .topic-chip, #app .nav-tab {
+    transition: background-color .16s ease, border-color .16s ease, color .16s ease, transform .16s ease;
+  }
+  #app .topic-chip:hover:not(:disabled) { transform: translateY(-2px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #app .tab-content.active .variant-hero,
+  #app .v8-preview { animation: student-arrive .2s ease-out both; }
+  @keyframes student-arrive {
+    from { opacity: .76; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+:where(#app, #login-screen, #tutor-modal) :is(button,input,select,a,summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+#global-tutor .tutor-fab-orbit { animation-iteration-count: 1; }
+#global-tutor.thinking .tutor-fab-orbit { animation-iteration-count: infinite; }
+#tutor-modal .tutor-window { min-height: 0; max-height: 100%; }
+#tutor-modal .tutor-quick { flex-shrink: 0; max-height: 25dvh; overflow-y: auto; }
+:is(#tutor-modal,#planner-chat) .tutor-error-action { margin-top: .55rem; }
+#tutor-modal .tutor-messages { scroll-behavior: auto; }
+@media (max-height: 560px) and (min-width: 601px) {
+  #tutor-modal { padding: .55rem; }
+  #tutor-modal .tutor-window { height: calc(100dvh - 1.1rem); }
+  #tutor-modal .tutor-head, #tutor-modal .tutor-compose { padding-block: .65rem; }
+  #tutor-modal .tutor-quick { padding-block: .4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+  #global-tutor .tutor-fab-orbit { display: none; }
+}
+
+:is(.task-text,.solution-box,.exam-solution) .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+
+/* Quiet feedback, keyboard affordances and touch targets. */
+#app .sidebar-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;cursor:default}
+#app .catalog-collapse{font:inherit;font-size:.81rem;font-weight:650;color:var(--brand-text);background:var(--canvas);border:1px solid var(--line);border-radius:8px;padding:7px 9px;min-height:36px;cursor:pointer}
+.theme-dark #app .catalog-collapse{color:#ddd5ff}
+#app :is(.tree-header,.tree-item,.catalog-collapse,#toggle-catalog):focus-visible,#app #current-title:focus{outline:2px solid currentColor;outline-offset:-2px}
+#app .nav-tab[aria-current=page]{font-weight:750}
+#app .answer-row button:disabled{box-shadow:none;filter:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  #app :is(.catalog-collapse,.tree-header,.tree-item,#toggle-catalog){transition:background-color calc(.16s * var(--motion,1)) ease,color calc(.16s * var(--motion,1)) ease,box-shadow calc(.16s * var(--motion,1)) ease}
+  #app .catalog-collapse:hover{box-shadow:0 2px 6px #26304822}
+}
+@media(max-width:760px){
+  #app .catalog-collapse,#app .task-card .answer-row button{min-height:44px}
+  #app .content-stats{line-height:1.35;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+  #app :is(.btn,.nav-tab,.topic-chip,.model-settings-button):is(:hover,:active){transform:none!important}
+  #app :is(.catalog-collapse,.tree-header,.tree-item,#toggle-catalog){transition:none!important}
+}
+body.no-motion #app :is(.btn,.nav-tab,.topic-chip,.model-settings-button):is(:hover,:active){transform:none!important}
+body.no-motion #app :is(.catalog-collapse,.tree-header,.tree-item,#toggle-catalog){transition:none!important}
+#app .sidebar-header h2{flex:1 1 124px}
+#app .catalog-collapse{font-size:.76rem;padding-inline:7px;box-shadow:none}
+@media (max-width:760px){
+  #app :is(.tasks-list,.progress-wrap,.variant-wrap){padding-bottom:84px;scroll-padding-bottom:84px}
+}
